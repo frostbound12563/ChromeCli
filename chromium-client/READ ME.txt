@@ -1,0 +1,12 @@
+Chromium Client - offline version (Dec 7, 2026)
+
+1. Unzip this whole folder somewhere (don't run it from inside the zip).
+2. Double-click "Play Chromium Client.html".
+3. Keep every file in the same folder: the launcher opens the engine files next to it.
+
+Playing on servers, accounts, clips and chat still need the internet. Singleplayer works offline.
+When you're online the launcher tells you if a newer offline version is out.
+Newest version: https://chromiumclient.com/download
+
+Dawn 26.2 is an unofficial port of DigitalIngot's Dawn client (formerly Feather). It is not made or
+endorsed by DigitalIngot. Dawn keeps its own worlds and settings, separate from Chromium's instances.

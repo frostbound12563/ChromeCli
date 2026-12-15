@@ -1,0 +1,15 @@
+{
+  "version": 202612071706,
+  "label": "Dec 7, 2026",
+  "engines": [
+    "dawn",
+    "live",
+    "oneeight",
+    "oneeightwasm",
+    "onetwelve",
+    "performance",
+    "rust",
+    "shaders",
+    "vanilla"
+  ]
+}
